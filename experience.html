@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Experience</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-image: url("./back.webp");
+      background-size: cover;   
+      background-position: center;
+      background-repeat: no-repeat; 
+      color: #fff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      text-align: center;
+    }
+
+    .container {
+      background: rgba(255, 255, 255, 0.12);
+      backdrop-filter: blur(10px);
+      padding: 40px;
+      border-radius: 15px;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.4);
+      max-width: 700px;
+      width: 90%;
+      animation: fadeUp 1s ease;
+    }
+
+    h1 {
+      font-size: 42px;
+      margin-bottom: 30px;
+      text-shadow: 2px 2px 8px rgba(0,0,0,0.6);
+    }
+
+    .experience {
+      margin-bottom: 20px;
+      padding: 20px;
+      background: rgba(255, 255, 255, 0.08);
+      border-radius: 10px;
+      box-shadow: 0 3px 8px rgba(0,0,0,0.3);
+      text-align: left;
+      animation: fadeIn 1s ease forwards;
+      opacity: 0;
+      transform: translateY(20px);
+    }
+
+    .experience h2 {
+      font-size: 22px;
+      margin-bottom: 8px;
+      color: #00f2fe;
+    }
+
+    .experience p {
+      font-size: 17px;
+      line-height: 1.6;
+    }
+
+    .back-link {
+      display: inline-block;
+      margin-top: 25px;
+      padding: 10px 20px;
+      background: #fff;
+      color: #764ba2;
+      border-radius: 6px;
+      font-weight: bold;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    .back-link:hover {
+      background: #222;
+      color: #fff;
+      transform: scale(1.05);
+    }
+
+   
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(40px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes fadeIn {
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+  
+    .experience:nth-child(2) { animation-delay: 0.3s; }
+    .experience:nth-child(3) { animation-delay: 0.6s; }
+    .experience:nth-child(4) { animation-delay: 0.9s; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Experience</h1>
+
+    <div class="experience">
+    <p>I am a student with experience in designing and developing websites. 
+      I have worked on projects that involve creating web layouts, adding 
+      interactive features, and making responsive designs that work on different devices.
+       I enjoy learning new tools and techniques to improve my skills and build
+        practical projects.</p>
+    </div>
+
+    <a href="index.html" class="back-link">← Back to Home</a>
+  </div>
+</body>
+</html>

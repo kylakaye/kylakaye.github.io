@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title> Velayo Website</title>
+  <style>
+    body {
+      background-image: url("./back.webp");
+      background-size: cover;   
+      background-position: center;
+      background-repeat: no-repeat; 
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    header {
+      background: linear-gradient(to bottom right, #58000048, #ffffff2f);
+      color: #000000;
+      padding: 40px;
+      text-align: center;
+      animation: fadeDown 1s ease-in-out;
+    }
+
+    header img {
+      width: 180px;
+      height: 180px;
+      border-radius: 50%;
+      object-fit: cover;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+      transition: transform 0.5s ease;
+    }
+
+    header img:hover {
+      transform: scale(1.1) rotate(5deg);
+    }
+
+    header h1 {
+        margin: 20px 0 10px;
+  font-size: 42px;
+  font-weight: bold;
+
+  animation: shine 4s linear infinite;
+  text-shadow: 2px 2px 8px rgba(0,0,0,0.4);
+    }
+
+    header p {
+        font-size: 20px;
+  font-style: italic;
+  font-weight: bold;
+  color: #fff;
+  letter-spacing: 2px;
+  text-shadow: 0 0 8px rgba(243, 157, 18, 0), 0 0 15px rgba(243, 156, 18, 0.6);
+  animation: fadeIn 2s ease-in-out;
+    }
+
+    nav {
+      background: #333;
+      padding: 12px;
+      text-align: center;
+      box-shadow: 0 2px 6px rgba(255, 255, 255, 0.345);
+      animation: fadeDown 1s ease-in-out;
+    }
+
+    nav a {
+      color: #fff;
+      margin: 0 18px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #f39c12;
+    }
+
+    .gallery-container {
+      margin: 30px auto;
+      padding: 20px;
+      max-width: 1100px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(255, 255, 255, 0.525);
+      color: #fff;
+      opacity: 0;
+      transform: translateY(40px);
+      animation: fadeInUp 1s forwards;
+    }
+
+  
+    .pictures-bg { animation-delay: 0.5s; }
+    .travel-bg { animation-delay: 1s; }
+    .friends-bg { animation-delay: 1.5s; }
+
+    .gallery-container h2 {
+      text-align: center;
+      margin-bottom: 20px;
+      font-size: 26px;
+      font-weight: bold;
+    }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .gallery-grid img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 10px;
+      box-shadow: 0 3px 8px rgba(0,0,0,0.3);
+      transition: transform 0.4s ease, box-shadow 0.4s ease;
+    }
+
+    .gallery-grid img:hover {
+      transform: scale(1.08);
+      box-shadow: 0 6px 20px rgba(255, 255, 255, 0.7);
+    }
+
+   
+    @keyframes fadeInUp {
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes fadeUp {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes fadeDown {
+      from {
+        opacity: 0;
+        transform: translateY(-20px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+    .footer-text {
+  text-align: center;
+  margin-top: 40px;
+  font-size: 16px;
+  letter-spacing: 2px;
+  color: #fff;
+  font-style: italic;
+  text-shadow: 2px 2px 8px rgba(0,0,0,0.5);
+  animation: glow 2s ease-in-out infinite alternate;
+}
+
+
+@keyframes glow {
+  from {
+    color: #ffffff;
+    text-shadow: 0 0 5px #00f2fe, 0 0 10px #00f2fe, 0 0 15px #4facfe;
+  }
+  to {
+    color: #f39c12;
+    text-shadow: 0 0 5px #f39c12, 0 0 10px #f39c12, 0 0 15px #ff6a00;
+  }
+}
+
+  </style>
+</head>
+<body>
+  <header>
+    <img src="./profile.jpg" alt="My Profile Picture">
+    <h1>Kyla Kaye Velayo</h1>
+    <p>Student Developer | Designer</p>
+    <p>Welcome to my Website</p>
+  </header>
+
+  <nav>
+    <a href="about.html">About</a>
+    <a href="./Hobbies.html">Hobbies</a>
+    <a href="./experience.html">Experience</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+
+  <section class="gallery-container pictures-bg">
+    <h2>My Pictures</h2>
+    <div class="gallery-grid">
+      <img src="./my1.jpg" alt="My Picture 1">
+      <img src="./my2.jpg" alt="My Picture 2">
+      <img src="./my3.jpg" alt="My Picture 3">
+      <img src="./my4.jpg" alt="My Picture 4">
+    </div>
+  </section>
+
+  <section class="gallery-container travel-bg">
+    <h2>Travel Memories</h2>
+    <div class="gallery-grid">
+      <img src="./trav1.jpg" alt="Travel Photo 1">
+      <img src="./trav2.jpg" alt="Travel Photo 2">
+      <img src="./rav3.jpg" alt="Travel Photo 3">
+      <img src="./trav4.jpg" alt="Travel Photo 4">
+    </div>
+  </section>
+
+  <section class="gallery-container friends-bg">
+    <h2>Friends</h2>
+    <div class="gallery-grid">
+      <img src="./friend4.jpg" alt="Family Photo 1">
+      <img src="./friend3.jpg" alt="Family Photo 2">
+      <img src="./friend2.jpeg" alt="Friends Photo 1">
+      <img src="./friend1.jpeg" alt="Friends Photo 2">
+    </div>
+  </section>
+<p class="footer-text">****** © 2025 Created by <b>Kyla Kaye</b> ******</p>
+
+</body>
+</html>
